@@ -1,1 +1,2 @@
 let cart = []
+popup()
