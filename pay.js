@@ -1,0 +1,2 @@
+pay()
+// check the total
